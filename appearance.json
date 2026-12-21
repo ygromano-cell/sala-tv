@@ -1,0 +1,17 @@
+{
+  "schema": 1, "cinema": true, "homeFocus": 0, "landscape": false,
+  "apps": ["com.google.android.youtube.tv","com.netflix.ninja","com.disney.disneyplus","ar.com.flow.androidtv","com.wbd.stream"],
+  "hiddenApps": [], "appTileFrame": false, "topButtonsPlain": true,
+  "iconShape": 1, "iconBorderWidth": 0, "iconBorderColor": "#DCE6F7",
+  "columns": 4, "dockScale": 75, "gridScale": 100, "gap": 8, "radius": 12,
+  "dockOpacity": 50, "margin": 28, "labels": false, "banners": true,
+  "showWeather": true, "showClock": true, "format24": true, "showDate": true,
+  "showGreeting": false, "showHero": false, "dockTop": false,
+  "clockSize": 90, "dateSize": 15, "greetingSize": 15, "clockPosition": 1,
+  "font": 0, "fontScale": 80, "textBold": true, "textColor": "#F1F4FA",
+  "wallpaperMode": 8, "wallpaperFit": 0, "rotationMinutes": 60,
+  "backdropOffset": 48, "backgroundColor": "#000000", "dim": 15, "glow": 0,
+  "glass": false, "glassOpacity": 25, "appFocusStyle": 1, "focusScale": 15,
+  "focusBorder": false, "focusColor": "#68D8FF", "animation": 220,
+  "idleMinutes": 2, "showRatings": true
+}
